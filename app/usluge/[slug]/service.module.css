@@ -1,0 +1,271 @@
+.page {
+  background-color: #0b1326;
+  min-height: 100vh;
+  color: #ffffff;
+  font-family: var(--font-poppins), sans-serif;
+  overflow-x: hidden;
+}
+
+.main {
+  padding-top: 104px;
+}
+
+/* ========== Hero ========== */
+
+.hero {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 52px 24px 44px;
+  text-align: center;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: clamp(28px, 3.6vw, 42px);
+  font-weight: 400;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+.heroSub {
+  margin: 22px 0 0;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.heroCta {
+  margin-top: 32px;
+}
+
+/* ========== Text sections (what-is, approach, deliverables, fit) ========== */
+
+.textSection {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.sectionTitle {
+  margin: 0 0 24px;
+  color: #ffffff;
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.prose {
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.prose p {
+  margin: 0 0 16px;
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.prose strong {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.numberedList {
+  list-style: none;
+  counter-reset: approach;
+  padding: 0;
+  margin: 6px 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.numberedList li {
+  text-align: center;
+}
+
+.numberedList li::before {
+  counter-increment: approach;
+  content: counter(approach) ". ";
+}
+
+.centeredList {
+  list-style: none;
+  counter-reset: centered;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.centeredList li {
+  text-align: center;
+}
+
+.centeredList li::before {
+  counter-increment: centered;
+  content: counter(centered) ". ";
+}
+
+.note {
+  margin: 22px 0 0;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.fitSub {
+  margin: 0 0 18px;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+/* ========== Process section ========== */
+
+.processSection {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.processLabel {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.processSub {
+  margin: 0 auto 40px;
+  max-width: 640px;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.processGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.processCard {
+  text-align: left;
+  min-height: 210px;
+  padding: 34px 28px;
+  border-radius: 10px;
+  border: 0.5px solid rgba(188, 232, 255, 0.15);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.processCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.processIcon {
+  flex: 0 0 auto;
+}
+
+.processCardTitle {
+  margin: 0;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.processCardText {
+  margin: 0;
+  color: #a2a2a2;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+/* ========== Responsive ========== */
+
+@media (max-width: 768px) {
+  .main {
+    padding-top: 88px;
+  }
+
+  .hero {
+    padding: 40px 20px 32px;
+  }
+
+  .heroSub {
+    font-size: 13px;
+  }
+
+  .textSection {
+    padding: 36px 20px;
+  }
+
+  .sectionTitle {
+    font-size: 20px;
+  }
+
+  .prose,
+  .numberedList,
+  .centeredList,
+  .note,
+  .fitSub {
+    font-size: 13px;
+  }
+
+  .processSection {
+    padding: 36px 20px;
+  }
+
+  .processLabel {
+    font-size: 20px;
+  }
+
+  .processSub {
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+
+  .processGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .processCardTitle {
+    font-size: 16px;
+  }
+
+  .processCardText {
+    font-size: 12px;
+  }
+}

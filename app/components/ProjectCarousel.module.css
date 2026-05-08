@@ -1,0 +1,173 @@
+.carousel {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 54px;
+}
+
+.viewport {
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 0.5px solid rgba(188, 232, 255, 0.18);
+}
+
+.track {
+  display: flex;
+  transition: transform 0.55s ease;
+}
+
+.slide {
+  min-width: 100%;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  min-height: 315px;
+}
+
+.imageWrap {
+  position: relative;
+  min-height: 315px;
+  overflow: hidden;
+  background: #15213b;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.meta {
+  padding: 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.tags span {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  background: #bce8ff;
+  color: #0b1326;
+  font-size: 12px;
+  font-weight: 300;
+  padding: 5px 11px;
+}
+
+.meta h3 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.meta p {
+  margin: 0;
+  color: #a2a2a2;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.controls {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.arrow,
+.dot {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.arrow {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 0.5px solid rgba(188, 232, 255, 0.35);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.arrow:hover {
+  background: rgba(188, 232, 255, 0.08);
+  transform: translateY(-2px);
+}
+
+.arrow img {
+  filter: brightness(0) saturate(100%) invert(91%) sepia(35%) saturate(769%) hue-rotate(174deg) brightness(102%) contrast(101%);
+}
+
+.next img {
+  transform: rotate(180deg);
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(188, 232, 255, 0.35);
+}
+
+.dotActive {
+  width: 24px;
+  border-radius: 999px;
+  background: #bce8ff;
+}
+
+@media (max-width: 768px) {
+  .carousel {
+    margin-bottom: 38px;
+  }
+
+  .slide {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .imageWrap {
+    min-height: 220px;
+  }
+
+  .meta {
+    padding: 22px;
+  }
+
+  .meta h3 {
+    font-size: 17px;
+  }
+
+  .meta p,
+  .tags span {
+    font-size: 11px;
+  }
+
+  .controls {
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .arrow {
+    width: 36px;
+    height: 36px;
+  }
+}

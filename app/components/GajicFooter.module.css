@@ -1,0 +1,137 @@
+.footer {
+  padding: 80px 24px 40px;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  padding-bottom: 60px;
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.logo {
+  filter: brightness(0) invert(1);
+  object-fit: contain;
+  width: 122px;
+  height: auto;
+}
+
+.brandDesc {
+  font-size: 16px;
+  font-weight: 300;
+  color: #a2a2a2;
+  line-height: 1.6;
+  max-width: 320px;
+  margin: 0;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+}
+
+.colTitle {
+  font-size: 20px;
+  font-weight: 300;
+  color: #ffffff;
+  margin: 0;
+}
+
+.colLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.colLink {
+  font-size: 18px;
+  font-weight: 300;
+  color: #ffffff;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.colLink:hover {
+  opacity: 0.7;
+}
+
+.bottom {
+  max-width: 1440px;
+  margin: 20px auto 0;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.copyright {
+  font-size: 16px;
+  font-weight: 300;
+  color: #a2a2a2;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 24px 72px;
+  }
+  .inner {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 12px;
+    padding-bottom: 40px;
+  }
+  .bottom {
+    padding-bottom: 24px;
+  }
+  .brandCol {
+    grid-column: 1 / -1;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+  .logo {
+    height: 46px;
+    width: auto;
+  }
+  .brandDesc {
+    font-size: 11px;
+    max-width: 280px;
+  }
+  .colTitle {
+    font-size: 11px;
+    font-weight: 500;
+  }
+  .col {
+    gap: 12px;
+  }
+  .colLink {
+    font-size: 11px;
+  }
+  .copyright {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Inherited from 768px grid */
+}

@@ -1,0 +1,485 @@
+.page {
+  background-color: #0b1326;
+  background-size: 1920px auto;
+  background-position: top center;
+  background-repeat: repeat-y;
+  min-height: 100vh;
+  color: #ffffff;
+  font-family: var(--font-poppins), sans-serif;
+  overflow-x: hidden;
+}
+
+.main {
+  padding-top: 104px;
+}
+
+.hero,
+.section,
+.contact {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 58px 24px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: center;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  margin-bottom: 14px;
+  color: #bce8ff;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.35;
+  max-width: 760px;
+}
+
+.subtitle {
+  margin: 14px 0 0;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+
+.media,
+.projectMedia {
+  display: block;
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(188, 232, 255, 0.12);
+}
+
+.media {
+  width: min(100%, 760px);
+  min-height: 338px;
+}
+
+.serviceSlider,
+.projectSlider {
+  width: 100%;
+  max-width: 860px;
+  overflow: hidden;
+  margin-top: 8px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+
+.serviceSliderTrack,
+.projectSliderTrack {
+  width: max-content;
+  display: flex;
+  gap: 14px;
+  animation: detailScroll 28s linear infinite;
+}
+
+.serviceSlider:hover .serviceSliderTrack,
+.projectSlider:hover .projectSliderTrack {
+  animation-play-state: paused;
+}
+
+.serviceSlide,
+.gallerySlide {
+  position: relative;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 0.5px solid rgba(188, 232, 255, 0.18);
+}
+
+.serviceSlide {
+  width: 240px;
+  height: 150px;
+}
+
+.gallerySlide {
+  width: 260px;
+  height: 330px;
+}
+
+.heroImage {
+  object-fit: cover;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px 54px;
+}
+
+.figmaPanel {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px 72px;
+}
+
+.includeGrid,
+.fitGrid,
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.includeCard,
+.fitItem,
+.metricCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(188, 232, 255, 0.1);
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.includeCard {
+  position: relative;
+}
+
+.includeIcon,
+.metricIcon {
+  margin-bottom: 18px;
+}
+
+.highlight {
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(188, 232, 255, 0.12);
+  padding: 20px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.centerHeader {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 44px;
+}
+
+.sectionTitle {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.sectionText {
+  margin: 0;
+  color: #a2a2a2;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.processGrid,
+.deliverablesGrid,
+.serviceGrid,
+.projectGrid {
+  display: grid;
+  gap: 16px;
+}
+
+.processGrid,
+.deliverablesGrid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.serviceGrid,
+.projectGrid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.processCard,
+.deliverable,
+.serviceCard,
+.projectCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(188, 232, 255, 0.1);
+  border-radius: 14px;
+}
+
+.processCard {
+  padding: 24px;
+}
+
+.processIndex {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #bce8ff;
+  color: #0b1326;
+  font-size: 14px;
+}
+
+.processCard h3,
+.includeCard h3,
+.metricCard h3,
+.serviceCard h2,
+.projectCard h2,
+.contact h2 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.processCard p,
+.includeCard p,
+.metricCard p,
+.serviceCard p,
+.projectCard p,
+.contact p {
+  margin: 0;
+  color: #a2a2a2;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.deliverable {
+  padding: 18px;
+  color: #ffffff;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.fitItem {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.6;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.serviceCard,
+.projectCard {
+  padding: 24px;
+}
+
+.serviceTop {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.serviceIcon {
+  filter: brightness(0) invert(1);
+}
+
+.cardLink {
+  display: inline-flex;
+  margin-top: 22px;
+  color: #bce8ff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 300;
+}
+
+.cardLink:hover {
+  text-decoration: underline;
+}
+
+.projectMedia {
+  aspect-ratio: 500 / 300;
+  margin-bottom: 18px;
+}
+
+.mockupStage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.phoneMockups {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  min-height: 420px;
+}
+
+.phoneFrame {
+  position: relative;
+  width: 188px;
+  height: 390px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(188, 232, 255, 0.12);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.24);
+}
+
+.wideGallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.projectImage {
+  object-fit: cover;
+}
+
+@keyframes detailScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 7px)); }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.tag {
+  border-radius: 999px;
+  background: #bce8ff;
+  color: #0b1326;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 300;
+}
+
+.contact {
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .processGrid,
+  .deliverablesGrid,
+  .includeGrid,
+  .fitGrid,
+  .metricsGrid,
+  .highlights,
+  .serviceGrid,
+  .projectGrid,
+  .mockupStage,
+  .wideGallery {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding-top: 88px;
+  }
+
+  .hero,
+  .section,
+  .contact {
+    padding: 44px 20px;
+  }
+
+  .hero,
+  .processGrid,
+  .deliverablesGrid,
+  .includeGrid,
+  .fitGrid,
+  .metricsGrid,
+  .highlights,
+  .serviceGrid,
+  .projectGrid,
+  .mockupStage,
+  .wideGallery {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .subtitle,
+  .sectionText,
+  .processCard p,
+  .includeCard p,
+  .metricCard p,
+  .serviceCard p,
+  .projectCard p,
+  .contact p {
+    font-size: 12px;
+  }
+
+  .sectionTitle {
+    font-size: 24px;
+  }
+
+  .media {
+    min-height: 220px;
+  }
+
+  .serviceSlide {
+    width: 62vw;
+    height: 40vw;
+  }
+
+  .gallerySlide {
+    width: 68vw;
+    height: 86vw;
+  }
+
+  .highlights {
+    padding-bottom: 30px;
+  }
+
+  .figmaPanel {
+    padding: 0 20px 44px;
+  }
+
+  .includeCard,
+  .fitItem,
+  .metricCard,
+  .processCard,
+  .serviceCard,
+  .projectCard {
+    padding: 20px;
+  }
+
+  .phoneMockups {
+    min-height: auto;
+  }
+
+  .phoneFrame {
+    width: 142px;
+    height: 294px;
+  }
+}

@@ -1,0 +1,95 @@
+.form {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  text-align: center;
+}
+
+.form label {
+  display: block;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.form p {
+  margin: 0 auto 22px;
+  color: #a2a2a2;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  flex: 1;
+  border: 0.5px solid rgba(188, 232, 255, 0.35);
+  background: transparent;
+  border-radius: 4px;
+  color: #ffffff;
+  padding: 10px 12px;
+  outline: none;
+}
+
+.row input:focus {
+  border-color: #bce8ff;
+  box-shadow: 0 0 0 3px rgba(188, 232, 255, 0.08);
+}
+
+.row input[aria-invalid="true"] {
+  border-color: #ffb3b3;
+}
+
+.row button {
+  border: 0;
+  border-radius: 999px;
+  background: #bce8ff;
+  color: #0b1326;
+  padding: 10px 24px;
+  cursor: pointer;
+  font-weight: 300;
+}
+
+.error,
+.success {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.error {
+  color: #ffb3b3;
+}
+
+.success {
+  color: #bce8ff;
+}
+
+@media (max-width: 768px) {
+  .form {
+    padding: 22px;
+  }
+
+  .form label {
+    font-size: 18px;
+  }
+
+  .form p,
+  .row input,
+  .row button {
+    font-size: 12px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}
